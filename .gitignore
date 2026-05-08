@@ -1,0 +1,16 @@
+aircanvas_env/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+aircanvas/__pycache__/
+aircanvas/saved_drawings/
+aircanvas/models/*.h5
+
+.env
+.venv/
+venv/
+
