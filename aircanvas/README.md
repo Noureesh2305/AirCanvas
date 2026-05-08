@@ -108,7 +108,6 @@ If the default webcam index does not work:
 python main.py 1
 ```
 
-## Demo Focus
+## Author
 
-Do not keep adding random features after this version. The goal is a stable, smooth, cleanly architected demo that presents AirCanvas as a polished gesture-based intelligent interaction platform.
-
+Shaik Noureesh
